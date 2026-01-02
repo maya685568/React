@@ -39,14 +39,7 @@ export default function UploadForm() {
       setPreview(URL.createObjectURL(file));
     }
   }, [avatarFile]);
-//   logic add file to api or backend
   const onSubmit = async (data) => {
-    // const formData = new FormData();
-    // formData.append("name", data.name);
-    // formData.append("email", data.email);
-    // formData.append("file", data.avatar[0]);
-    // console.log("The data of formData: ", formData);
-
     const res = await fetch('https://api.escuelajs.co/api/v1/files/upload',{
         method: "POST", 
         // headers: {
@@ -60,12 +53,7 @@ export default function UploadForm() {
     }else{
         console.log("Please try again!")
     }
-
-    // Simulate upload
-    // await new Promise((r) => setTimeout(r, 1500));
-    // console.log("Uploaded:", Object.fromEntries(formData));
-    // alert("Profile created successfully!");
-  };
+};
   return (
     <div style={{ maxWidth: 500, margin: "2rem auto", padding: "2rem", border: "1px solid #ddd" }}>
       <h1>Create Profile</h1>

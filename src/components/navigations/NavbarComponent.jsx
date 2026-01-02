@@ -2,16 +2,17 @@ import { NavLink } from "react-router-dom";
 
 export default function NavbarComponent() {
     return (
-        <nav className="bg-white border-gray-200 py-2.5 dark:bg-gray-900">
+        // <nav className="bg-white border-gray-200 py-2.5 dark:bg-gray-900">
+        <nav className="bg-white border-gray-400 py-2.5 to-blue-400 bg-gradient-to dark:bg-gray-900">
             <div className="flex flex-wrap items-center justify-between max-w-7xl px-4 mx-auto">
                 <NavLink to="/" className="flex items-center">
                     <img
-                        src="https://www.svgrepo.com/show/499962/music.svg"
-                        className="h-6 mr-3 sm:h-9"
-                        alt="Landwind Logo"
+                        src="https://www.pngmart.com/files/23/Nike-Logo-PNG.png"
+                        className="h-6 mr-6 sm:h-9"
+                        alt="Nike Logo"
                     />
                     <span className="self-center text-xl font-semibold whitespace-nowrap dark:text-gray-700">
-                        Landwind
+                  
                     </span>
                 </NavLink>
                 <div className="flex items-center lg:order-2">
@@ -19,7 +20,7 @@ export default function NavbarComponent() {
                         <span />
                     </div>
                     <NavLink
-                        to="https://themesberg.com/product/tailwind-css/landing-page"
+                        to="https://www.facebook.com/thy.maya.129?mibextid=LQQJ4d"
                         className="text-gray-700 bg-purple-700 hover:bg-purple-800 focus:ring-4 focus:ring-purple-300 font-medium rounded-lg text-sm px-4 lg:px-5 py-2 lg:py-2.5 sm:mr-2 lg:mr-0 dark:bg-purple-600 dark:hover:bg-purple-700 focus:outline-none dark:focus:ring-purple-800"
                     >
                         Download

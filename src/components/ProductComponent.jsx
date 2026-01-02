@@ -2,10 +2,10 @@ import { Link } from "react-router-dom";
 
 export default function ProductCardList({image, title, description, price,id}) {
     return (
-        <div className="h-screen w-full flex items-center justify-center   dark:bg-gray-800">
+        <div className="">
             {/* product card */}
             <Link to={`/product/${id}`}>
-                   <article className="max-w-sm w-full bg-white rounded-lg shadow-lg overflow-hidden dark:bg-gray-700">
+                   <article className="max-w-sm w-full bg-white rounded-lg shadow-lg overflow-hidden bgradient-to-b from-white to-blue-100 hover:from-white hover:to-blue-50 dark:bg-gray-800 dark:border-gray-700 dark:hover:bg-gray-700 transition-all duration-">
                 <div>
                     <img
                         className="object-cover h-64 w-full"
